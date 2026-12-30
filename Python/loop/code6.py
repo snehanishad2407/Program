@@ -1,0 +1,18 @@
+num=int(input("Enter the number:"))
+temp=num
+digits=0
+while temp>0:
+    digits+=1
+    temp//=10
+
+    temp=num
+    sum=0
+    while temp>0:
+        digit=temp%10
+        sum+=digit**digits
+        temp//=10
+
+if sum==num:
+    print(num,"is an armstrong number")
+else:
+    print(num,"is not an armstrong number")
